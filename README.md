@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Divya Dharshini! 👋
 
-<!--
-**dharshinisunil/dharshinisunil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Generative AI Student
 
-Here are some ideas to get you started:
+💻 Aspiring Technology Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+- Python
+- SQL
+- HTML & CSS
+- JavaScript
+- Git & GitHub
+
+🚀 Interested in:
+- Artificial Intelligence
+- Data Analytics
+- Software Development
+
+📌 Projects:
+Coming soon!
+
+🔗 LinkedIn: https://linkedin.com/in/divya-dharshini
