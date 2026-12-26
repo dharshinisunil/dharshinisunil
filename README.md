@@ -43,7 +43,7 @@ I'm a passionate technology student interested in building intelligent applicati
 
 ## 🔗 Connect With Me
 
-- LinkedIn: https://linkedin.com/in/divya-dharshini
+- LinkedIn: https://www.linkedin.com/in/divya-dharshini-1572bb327
 - GitHub: https://github.com/dharshinisunil
 
 ---
